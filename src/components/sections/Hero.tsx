@@ -57,21 +57,13 @@ export function Hero({ t }: Props) {
       </div>
 
       <div data-parallax-texto className="lienzo -mt-24 md:mt-0">
-        <p className="flex items-center gap-2.5">
-          <span aria-hidden="true" className="relative flex size-2 shrink-0">
-            <span className="absolute inline-flex size-full animate-ping rounded-full bg-acentovivo opacity-60" />
-            <span className="relative inline-flex size-2 rounded-full bg-acentovivo" />
-          </span>
-          <span className="etiqueta text-texto">{t.hero.disponible}</span>
-        </p>
-
         {/* Cada letra gira en 3D al cargar (ver .letra). Es CSS y no GSAP a
             propósito: GSAP llega en un import diferido, y esperarlo dejaría
             ver el nombre quieto y luego saltar. El nombre para lectores de
             pantalla va entero en un span oculto, porque las letras sueltas
             se leerían deletreadas; es más fiable que un aria-label en un
             encabezado. El apellido en violeta, igual que en el CV. */}
-        <h1 id="hero-titulo" className="mt-6 text-gigante text-texto">
+        <h1 id="hero-titulo" className="text-gigante text-texto">
           <span className="sr-only">{NOMBRE.flat().join(" ")}</span>
           {NOMBRE.map((palabras, linea) => (
             <span
