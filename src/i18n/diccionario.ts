@@ -40,7 +40,7 @@ const diccionario = {
       etiqueta: "Sobre mí",
       titulo: "Quién soy",
       parrafos: [
-        "Soy analista e ingeniero de datos, y también desarrollo full stack. Estudié Ingeniería Civil en Informática en la Universidad Andrés Bello, con egreso en 2026.",
+        "Soy ingeniero de software, de datos y full stack. Estudié Ingeniería Civil en Informática en la Universidad Andrés Bello, con egreso en 2026.",
         "Hoy soy ingeniero de software en Makana, una startup de bienestar. Trabajo en su plataforma de datos de wearables, en GCP, y en el backend del módulo de Entrenamiento.",
         "Antes pasé un año y medio en CMPC. En la Práctica I fui analista de datos en End User Care TI, con tableros y modelos en Power BI y Power Query. En la Práctica II, en Cybersecurity Operations TI/OT, automaticé reportes sobre los tickets del área y construí su portal interno, desde la interfaz hasta su puesta en marcha.",
         "Entrego interfaces terminadas, no maquetas. Traduzco un diseño de Figma a una interfaz responsive y accesible, y defino la jerarquía visual cuando el diseño todavía no existe.",
@@ -142,7 +142,7 @@ const diccionario = {
       etiqueta: "About",
       titulo: "Who I am",
       parrafos: [
-        "I'm a data analyst and data engineer, and I also build full stack. I studied Computer Engineering at Universidad Andrés Bello in Santiago, graduating in 2026.",
+        "I'm a software, data and full stack engineer. I studied Computer Engineering at Universidad Andrés Bello in Santiago, graduating in 2026.",
         "Today I'm a software engineer at Makana, a wellbeing startup. I work on its wearables data platform, on GCP, and on the back end of the Training module.",
         "Before that I spent a year and a half at CMPC. In my first internship I was a data analyst in End User Care IT, building Power BI and Power Query dashboards and models. In my second, in IT/OT Cybersecurity Operations, I automated reporting on the team's tickets and built its internal portal, from the interface through to launch.",
         "I ship finished interfaces, not mockups. I turn a Figma design into a responsive, accessible interface — and define the visual hierarchy myself when the design doesn't exist yet.",
