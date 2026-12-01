@@ -26,12 +26,12 @@ const diccionario = {
       codigo: "EN",
     },
     hero: {
-      rol: "Desarrollador Full Stack & Data Analyst",
+      rol: "Data Analyst & Data Engineer · Full Stack",
       /** Segunda mitad del titular: las tres herramientas del lado de datos. */
-      herramientas: "Power Apps · Power BI · Python",
-      disponible: "Disponible para proyectos freelance",
+      herramientas: "SQL · Python · Power BI",
+      disponible: "Hoy en Makana: datos y backend",
       intro:
-        "Construyo interfaces web y las llevo a producción con React, TypeScript y Tailwind. Vengo del análisis de datos, así que también me muevo en Power BI, Power Apps y Python cuando el proyecto lo pide.",
+        "Trabajo con datos de punta a punta: los integro desde distintas fuentes, los normalizo, los dejo en una base confiable y los convierto en reportes y en interfaces que sirven para decidir.",
       verProyectos: "Ver proyectos",
       altFoto:
         "Benjamín Peña Díaz, de perfil y con lentes de sol, frente a un cerro. Fotografía en blanco y negro.",
@@ -40,10 +40,11 @@ const diccionario = {
       etiqueta: "Sobre mí",
       titulo: "Quién soy",
       parrafos: [
-        "Soy desarrollador full stack y analista de datos. Estoy terminando Ingeniería Civil en Informática en la Universidad Andrés Bello, egreso en noviembre de 2026, y estoy disponible para proyectos freelance.",
-        "Pasé un año y medio en CMPC: primero como analista de datos, armando tableros en Power BI, y después en Cybersecurity Operations TI/OT, donde diseñé y construí el portal interno del área, desde la arquitectura de la interfaz hasta su puesta en marcha.",
+        "Soy analista e ingeniero de datos, y también desarrollo full stack. Estudié Ingeniería Civil en Informática en la Universidad Andrés Bello, con egreso en 2026.",
+        "Hoy trabajo en Makana, una startup de bienestar. Ahí trabajo en la plataforma de datos de wearables, que integra y normaliza en un modelo común los datos de salud de Garmin, Whoop, Oura, Polar, Strava, Apple Health y otras fuentes. La llevamos de una VM a servicios administrados en GCP, y reviso la calidad de sus datos en producción con SQL. También trabajo en el backend del módulo de Entrenamiento, que genera los planes de cada persona.",
+        "Antes pasé un año y medio en CMPC. En la Práctica I fui analista de datos en End User Care TI, con tableros y modelos en Power BI y Power Query. En la Práctica II, en Cybersecurity Operations TI/OT, automaticé reportes sobre los tickets del área y construí su portal interno, desde la interfaz hasta su puesta en marcha.",
         "Entrego interfaces terminadas, no maquetas. Traduzco un diseño de Figma a una interfaz responsive y accesible, y defino la jerarquía visual cuando el diseño todavía no existe.",
-        "Construyo de punta a punta, del frontend al backend, y también tomo un tablero en Power BI, una app interna en Power Apps o un script en Python. Haber trabajado de los dos lados me ayuda a construir interfaces que entienden los datos que muestran.",
+        "Haber trabajado de los dos lados, en los datos y en la interfaz, me ayuda a construir pipelines pensando en quién va a usar el resultado, e interfaces que entienden los datos que muestran.",
       ],
       /** La frase que cierra el tercer párrafo, sacada a cita de cartel. */
       cita: {
@@ -81,7 +82,7 @@ const diccionario = {
       etiqueta: "Contacto",
       titulo: "Hablemos",
       bajada:
-        "¿Tienes un proyecto en mente? Escríbeme y te respondo dentro de un día hábil.",
+        "¿Conversamos? Escríbeme y te respondo dentro de un día hábil.",
       email: "Correo",
       ubicacion: "Ubicación",
       botonCorreo: "Copiar mi correo",
@@ -91,9 +92,9 @@ const diccionario = {
       correoFilaCopia: "(copia la dirección al portapapeles)",
       descargarCV: "Descargar CV",
       cvFormato: "(PDF)",
-      asuntoCorreo: "Proyecto freelance",
+      asuntoCorreo: "Contacto desde tu portafolio",
       cuerpoCorreo:
-        "Hola Benjamín,\n\nTe escribo porque me gustaría conversar sobre un proyecto.\n\n",
+        "Hola Benjamín,\n\nTe escribo porque me gustaría conversar contigo.\n\n",
     },
     pie: {
       derechos: "Hecho en Santiago de Chile.",
@@ -128,11 +129,11 @@ const diccionario = {
       codigo: "ES",
     },
     hero: {
-      rol: "Full Stack Developer & Data Analyst",
-      herramientas: "Power Apps · Power BI · Python",
-      disponible: "Available for freelance projects",
+      rol: "Data Analyst & Data Engineer · Full Stack",
+      herramientas: "SQL · Python · Power BI",
+      disponible: "Now at Makana: data and back end",
       intro:
-        "I build web interfaces and ship them to production with React, TypeScript and Tailwind. I come from data analysis, so I'm just as comfortable in Power BI, Power Apps and Python when a project calls for it.",
+        "I work with data end to end: I bring it in from different sources, normalise it, land it in a reliable database and turn it into reports and interfaces that help people decide.",
       verProyectos: "View projects",
       altFoto:
         "Benjamín Peña Díaz in profile, wearing sunglasses, in front of a hillside. Black and white photograph.",
@@ -141,10 +142,11 @@ const diccionario = {
       etiqueta: "About",
       titulo: "Who I am",
       parrafos: [
-        "I'm a full stack developer and data analyst. I'm finishing a Computer Engineering degree at Universidad Andrés Bello in Santiago, graduating in November 2026, and I'm available for freelance projects.",
-        "I spent a year and a half at CMPC: first as a data analyst building Power BI dashboards, then in IT/OT Cybersecurity Operations, where I designed and built the team's internal portal, from the interface architecture through to launch.",
+        "I'm a data analyst and data engineer, and I also build full stack. I studied Computer Engineering at Universidad Andrés Bello in Santiago, graduating in 2026.",
+        "Today I work at Makana, a wellbeing startup. I work on its wearables data platform, which brings health data from Garmin, Whoop, Oura, Polar, Strava, Apple Health and other sources into one common model. We moved it from a VM to managed services on GCP, and I check its data quality in production with SQL. I also work on the back end of the Training module, which generates each person's plan.",
+        "Before that I spent a year and a half at CMPC. In my first internship I was a data analyst in End User Care IT, building Power BI and Power Query dashboards and models. In my second, in IT/OT Cybersecurity Operations, I automated reporting on the team's tickets and built its internal portal, from the interface through to launch.",
         "I ship finished interfaces, not mockups. I turn a Figma design into a responsive, accessible interface — and define the visual hierarchy myself when the design doesn't exist yet.",
-        "I build end to end, from frontend to backend, and I'll also take on a Power BI dashboard, an internal Power Apps tool or a Python script. Having worked on both sides helps me build interfaces that understand the data they show.",
+        "Having worked on both sides, data and interface, helps me build pipelines with the end user in mind, and interfaces that understand the data they show.",
       ],
       cita: {
         antes: "“I make sure the final product looks good and ",
@@ -181,7 +183,7 @@ const diccionario = {
       etiqueta: "Contact",
       titulo: "Let's talk",
       bajada:
-        "Have a project in mind? Send me a note and I'll reply within one business day.",
+        "Shall we talk? Send me a note and I'll reply within one business day.",
       email: "Email",
       ubicacion: "Location",
       botonCorreo: "Copy my email",
@@ -190,9 +192,9 @@ const diccionario = {
       correoFilaCopia: "(copies the address to the clipboard)",
       descargarCV: "Download CV",
       cvFormato: "(PDF, in Spanish)",
-      asuntoCorreo: "Freelance project",
+      asuntoCorreo: "Reaching out from your portfolio",
       cuerpoCorreo:
-        "Hi Benjamín,\n\nI'm reaching out because I'd like to talk about a project.\n\n",
+        "Hi Benjamín,\n\nI'm reaching out because I'd like to talk with you.\n\n",
     },
     pie: {
       derechos: "Made in Santiago, Chile.",

@@ -3,6 +3,21 @@ import type { Hito } from "@/types";
 /** Línea de tiempo, del hito más reciente al más antiguo. Fechas según el CV. */
 export const experiencia: Hito[] = [
   {
+    id: "makana",
+    organizacion: "Makana",
+    rol: {
+      es: "Desarrollador backend y datos",
+      en: "Back end and data developer",
+    },
+    periodo: { es: "Mayo 2026 — Hoy", en: "May 2026 — Present" },
+    lugar: "Santiago, Chile",
+    descripcion: {
+      es: "Plataforma de datos de wearables (Python, FastAPI, PostgreSQL, Redis): integración y normalización de datos de salud de Garmin, Whoop, Oura, Polar, Strava, Suunto, Google Health Connect y Apple Health en un modelo común, con la fuente de cada valor. Migración desde una VM a GCP (Cloud Run, Cloud SQL, Secret Manager), migraciones de esquema sin caídas y control de calidad de datos en producción con SQL. En el módulo de Entrenamiento (Ruby on Rails, PostgreSQL, Flutter), la lógica que genera planes de entrenamiento y de carrera, y el onboarding definido a partir de entrevistas con usuarios.",
+      en: "Wearables data platform (Python, FastAPI, PostgreSQL, Redis): integrating and normalising health data from Garmin, Whoop, Oura, Polar, Strava, Suunto, Google Health Connect and Apple Health into one common model, keeping the source of every value. Moved it from a VM to GCP (Cloud Run, Cloud SQL, Secret Manager), with zero-downtime schema migrations and data quality checks in production with SQL. In the Training module (Ruby on Rails, PostgreSQL, Flutter), the logic that generates training and running plans, and an onboarding shaped by user interviews.",
+    },
+    actual: true,
+  },
+  {
     id: "tesis",
     organizacion: "Universidad Andrés Bello",
     rol: {
@@ -10,15 +25,14 @@ export const experiencia: Hito[] = [
       en: "Thesis student · Computer Engineering",
     },
     periodo: {
-      es: "2026 — Egreso noviembre 2026",
-      en: "2026 — Graduating November 2026",
+      es: "2026",
+      en: "2026",
     },
     lugar: "Santiago, Chile",
     descripcion: {
-      es: "Triple Resolutive Approach: tres configuraciones de Búsqueda Tabú (básica, intermedia y avanzada) para cinco problemas de optimización combinatoria, en Python. La avanzada baja la brecha promedio de 6,50 % a 3,40 %. Presentado en ECP 2026 y publicado como dataset con DOI. Profesor guía: Gustavo Gatica. En paralelo, tomo proyectos freelance de frontend.",
-      en: "Triple Resolutive Approach: three Tabu Search configurations (basic, intermediate and advanced) for five combinatorial optimisation problems, in Python. The advanced one cuts the average gap from 6.50% to 3.40%. Presented at ECP 2026 and published as a dataset with a DOI. Supervisor: Gustavo Gatica. In parallel, I take on freelance frontend work.",
+      es: "Triple Resolutive Approach: tres configuraciones de Búsqueda Tabú (básica, intermedia y avanzada) para cinco problemas de optimización combinatoria, en Python. La avanzada baja la brecha promedio de 6,50 % a 3,40 %. Presentado en ECP 2026 y publicado como dataset con DOI. Profesor guía: Gustavo Gatica.",
+      en: "Triple Resolutive Approach: three Tabu Search configurations (basic, intermediate and advanced) for five combinatorial optimisation problems, in Python. The advanced one cuts the average gap from 6.50% to 3.40%. Presented at ECP 2026 and published as a dataset with a DOI. Supervisor: Gustavo Gatica.",
     },
-    actual: true,
     enlaces: [
       {
         etiqueta: { es: "Dataset (DOI)", en: "Dataset (DOI)" },
@@ -38,8 +52,8 @@ export const experiencia: Hito[] = [
     id: "cmpc-ciberseguridad",
     organizacion: "CMPC",
     rol: {
-      es: "Práctica profesional · Cybersecurity Operations TI/OT",
-      en: "Internship · IT/OT Cybersecurity Operations",
+      es: "Práctica II · Cybersecurity Operations TI/OT",
+      en: "Internship II · IT/OT Cybersecurity Operations",
     },
     periodo: { es: "Enero — Junio 2026", en: "January — June 2026" },
     lugar: "Santiago, Chile · Híbrido",
@@ -52,11 +66,11 @@ export const experiencia: Hito[] = [
     id: "cmpc-datos",
     organizacion: "CMPC",
     rol: {
-      es: "Analista de datos · Prácticas I y II",
-      en: "Data analyst · Internships I and II",
+      es: "Práctica I · Analista de datos, End User Care TI",
+      en: "Internship I · Data analyst, End User Care IT",
     },
     periodo: { es: "Enero 2025 — Enero 2026", en: "January 2025 — January 2026" },
-    lugar: "Santiago, Chile",
+    lugar: "Santiago, Chile · Híbrido",
     descripcion: {
       es: "Dashboards y modelos de datos para End User Care TI y áreas transversales. Transformación de datos con Power Query y automatización de reportes con apoyo de IA, reemplazando un proceso manual de consolidación.",
       en: "Dashboards and data models for End User Care IT and cross-functional teams. Data transformation with Power Query and AI-assisted report automation, replacing a manual consolidation process.",

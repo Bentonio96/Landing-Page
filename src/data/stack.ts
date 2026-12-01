@@ -38,14 +38,21 @@ export const stack: CategoriaStack[] = [
   },
   {
     id: "datos",
-    titulo: { es: "Datos y back", en: "Data and back end" },
+    titulo: { es: "Datos y backend", en: "Data and back end" },
     items: [
+      { nombre: "SQL", principal: true },
+      { nombre: "Python", principal: true },
       { nombre: "Power BI", principal: true },
       { nombre: "Power Query", principal: true },
+      { nombre: "PostgreSQL" },
+      { nombre: "FastAPI" },
+      { nombre: "Ruby on Rails" },
+      { nombre: "Redis" },
+      { nombre: "GCP · Cloud Run · Cloud SQL" },
+      { nombre: "Docker" },
       { nombre: "SQL Server" },
       { nombre: "Oracle" },
       { nombre: "REST / SOAP" },
-      { nombre: "Python" },
       { nombre: ".NET" },
       { nombre: "Java" },
       { nombre: "IA generativa" },
@@ -68,6 +75,9 @@ export const stack: CategoriaStack[] = [
     titulo: { es: "Incorporando", en: "Currently learning" },
     // Ninguna se resalta: por definición no son las principales.
     items: [
+      { nombre: "dbt" },
+      { nombre: "Airflow" },
+      { nombre: "BigQuery" },
       { nombre: "shadcn/ui" },
       { nombre: "Zustand" },
       { nombre: "Storybook" },

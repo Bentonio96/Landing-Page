@@ -77,17 +77,17 @@ export const seo: Record<"es" | "en", { titulo: string; descripcion: string }> &
   palabrasClave: Texto;
 } = {
   es: {
-    titulo: "Benjamín Peña — Desarrollador Full Stack & Data Analyst",
+    titulo: "Benjamín Peña — Data Analyst & Data Engineer",
     descripcion:
-      "Desarrollador full stack y analista de datos en Santiago de Chile. Interfaces con React, TypeScript y Tailwind; datos con Power BI, Power Apps y Python. Disponible para proyectos freelance.",
+      "Analista e ingeniero de datos en Santiago de Chile. Pipelines e integración de datos con Python, SQL, PostgreSQL y GCP; reportes en Power BI; interfaces con React y TypeScript.",
   },
   en: {
-    titulo: "Benjamín Peña — Full Stack Developer & Data Analyst",
+    titulo: "Benjamín Peña — Data Analyst & Data Engineer",
     descripcion:
-      "Full stack developer and data analyst in Santiago, Chile. Interfaces with React, TypeScript and Tailwind; data with Power BI, Power Apps and Python. Available for freelance projects.",
+      "Data analyst and data engineer in Santiago, Chile. Data pipelines and integration with Python, SQL, PostgreSQL and GCP; Power BI reporting; interfaces with React and TypeScript.",
   },
   palabrasClave: {
-    es: "desarrollador full stack, analista de datos, React, TypeScript, Tailwind, Next.js, Power Apps, Power BI, Power Pages, Python, freelance, Santiago, Chile",
-    en: "full stack developer, data analyst, React, TypeScript, Tailwind, Next.js, Power Apps, Power BI, Power Pages, Python, freelance, Santiago, Chile",
+    es: "analista de datos, ingeniero de datos, data engineer, SQL, Python, PostgreSQL, GCP, Power BI, Power Query, React, TypeScript, full stack, Santiago, Chile",
+    en: "data analyst, data engineer, SQL, Python, PostgreSQL, GCP, Power BI, Power Query, React, TypeScript, full stack, Santiago, Chile",
   },
 };
